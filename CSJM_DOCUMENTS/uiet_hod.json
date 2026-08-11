@@ -1,0 +1,65 @@
+[
+    {
+        "name": "Dr. Brishti Mitra",
+        "department": "DEAN ACADEMICS",
+        "email": "dean_acad@csjmu.ac.in",
+        "mobile_no": "9935167873",
+        "profile_url": "https://csjmu.ac.in/all-faculty/dr-brishti-mitra/"
+    },
+    {
+        "name": "Dr. Alok Kumar",
+        "department": "Director of University Institute of Engineering and Technology (UIET)",
+        "email": "director.uiet@csjmu.ac.in",
+        "mobile_no": "7007713064",
+        "profile_url": "https://csjmu.ac.in/all-faculty/dr-alok-kumar/"
+    },
+    {
+        "name": "Dr. Sandesh Gupta",
+        "department": "Computer Science & Engineering",
+        "email": "sandesh@csjmu.ac.in",
+        "mobile_no": "9830530450",
+        "profile_url": "https://csjmu.ac.in/all-faculty/dr-sandesh-gupta/"
+    },
+    {
+        "name": "Dr. Ajeet Kumar Srivastava",
+        "department": "Electronics & Communication Engineering",
+        "email": "ajeetsrivastava@csjmu.ac.in",
+        "mobile_no": "9307511919",
+        "profile_url": "https://csjmu.ac.in/all-faculty/er-ajeet-kumar-srivastva/"
+    },
+    {
+        "name": "Dr. Pushpa Mamoria",
+        "department": "Computer Applications",
+        "email": "pushpamamoria@csjmu.ac.in",
+        "mobile_no": "9455816503",
+        "profile_url": "https://csjmu.ac.in/all-faculty/dr-pushpa-mamoria/"
+    },
+    {
+        "name": "Dr. Vijay Kumar Kashyap",
+        "department": "Materials Science & Metallurgical Engineering",
+        "email": "vijaykashyap@csjmu.ac.in",
+        "mobile_no": "8765673930",
+        "profile_url": "https://csjmu.ac.in/all-faculty/dr-vijay-kumar-kashyap/"
+    },
+    {
+        "name": "Dr. Gaurav Kumar Pandey",
+        "department": "Mechanical Engineering",
+        "email": "gauravkpandey@csjmu.ac.in",
+        "mobile_no": "9889709786",
+        "profile_url": "https://csjmu.ac.in/all-faculty/dr-gaurav-kumar-pandey/"
+    },
+    {
+        "name": "Dr. Abhishek Kumar Chandra",
+        "department": "Chemical Engineering",
+        "email": "abhishekchandra@csjmu.ac.in",
+        "mobile_no": "9450326388",
+        "profile_url": "https://csjmu.ac.in/all-faculty/dr-abhishek-kumar-chandra/s"
+    },
+    {
+        "name": "Ar. Ashutosh Pathak",
+        "department": "Vocational Studies",
+        "email": "ashutoshpathak@csjmu.ac.in",
+        "mobile_no": "",
+        "profile_url": "https://csjmu.ac.in/all-faculty/ar-ashutosh-pathak/"
+    }
+]

@@ -1,0 +1,686 @@
+[
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "B.Tech. in Computer Science and Engineering",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "B.Tech. in CSE (Artificial Intelligence)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "B.Tech. in Electronics and Communication Engineering",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "B.Tech. in Chemical Engineering",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "B.Tech. in Mechanical Engineering",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "B.Tech. in Materials Science and Metallurgical Engineering",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "B.Tech. in Chemical Engineering (Lateral Entry)",
+    "Level": "UG",
+    "Type": "Lateral Entry"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "B.Tech. in ECE (Lateral Entry)",
+    "Level": "UG",
+    "Type": "Lateral Entry"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "B.Tech. in Mechanical Engineering (Lateral Entry)",
+    "Level": "UG",
+    "Type": "Lateral Entry"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "B.Tech. in Materials Science & Metallurgy (Lateral Entry)",
+    "Level": "UG",
+    "Type": "Lateral Entry"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "M.Tech. in Computer Science and Engineering",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "M.Tech. in Electronics and Communication Engineering",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "M.Tech. in NanoScience and NanoTechnology",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "BCA",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "MCA",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "Integrated M.Sc. Electronics (VLSI & IoT)",
+    "Level": "UG+PG",
+    "Type": "Integrated"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "B.Voc (Interior Design)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "Bachelor of Design (B.Des.)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "Diploma in Fashion Technology",
+    "Level": "Diploma",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "Diploma in Chemical Engineering",
+    "Level": "Diploma",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "Diploma in Electrical Engineering",
+    "Level": "Diploma",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "Diploma in Mechanical Engineering",
+    "Level": "Diploma",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Engineering & Technology",
+    "Programme": "Diploma in Metallurgy and Material Technology",
+    "Level": "Diploma",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Life Sciences & Biotechnology",
+    "Programme": "B.Sc (Hons.) Biotechnology",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Life Sciences & Biotechnology",
+    "Programme": "B.Sc (Hons.) Biological Sciences",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Life Sciences & Biotechnology",
+    "Programme": "B.Sc.-M.Sc. Integrated Biotechnology",
+    "Level": "UG+PG",
+    "Type": "Integrated"
+  },
+  {
+    "School / Department": "School of Life Sciences & Biotechnology",
+    "Programme": "M.Sc. Life Sciences",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Life Sciences & Biotechnology",
+    "Programme": "M.Sc. Biotechnology",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Life Sciences & Biotechnology",
+    "Programme": "M.Sc. Microbiology",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Life Sciences & Biotechnology",
+    "Programme": "M.Sc. Biochemistry",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Life Sciences & Biotechnology",
+    "Programme": "M.Sc. Forensic Science (New)",
+    "Level": "PG",
+    "Type": "New"
+  },
+  {
+    "School / Department": "School of Basic Sciences",
+    "Programme": "B.Sc. (Hons.) Physics",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Basic Sciences",
+    "Programme": "B.Sc. (Hons.) Chemistry",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Basic Sciences",
+    "Programme": "B.Sc. (Hons.) Mathematics",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Basic Sciences",
+    "Programme": "B.Sc. (Combination) / B.Sc. Honours / B.Sc. Honours with Research",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Basic Sciences",
+    "Programme": "M.Sc. Physics",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Basic Sciences",
+    "Programme": "M.Sc. Chemistry",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Basic Sciences",
+    "Programme": "M.Sc. Industrial Chemistry",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Basic Sciences",
+    "Programme": "M.Sc. Mathematics",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Basic Sciences",
+    "Programme": "M.Sc. Mathematics with AI and Data Science (New)",
+    "Level": "PG",
+    "Type": "New"
+  },
+  {
+    "School / Department": "School of Basic Sciences",
+    "Programme": "M.Sc. Chemistry  Fragrance & Flavour Chemistry (New)",
+    "Level": "PG",
+    "Type": "New"
+  },
+  {
+    "School / Department": "School of Basic Sciences",
+    "Programme": "M.Sc. Environmental Science and Technology",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Basic Sciences",
+    "Programme": "M.Sc. Environment Science  Sustainability and Governance (New)",
+    "Level": "PG",
+    "Type": "New"
+  },
+  {
+    "School / Department": "School of Basic Sciences",
+    "Programme": "MA Geography",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Basic Sciences",
+    "Programme": "M.Sc. Geography with GIS and Remote Sensing",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Basic Sciences",
+    "Programme": "Certificate course in Vedic Mathematics",
+    "Level": "Certificate",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Health Sciences",
+    "Programme": "Bachelor of Physiotherapy (BPT)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Health Sciences",
+    "Programme": "B.Sc. in Medical Laboratory Technology (B.Sc. MLT)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Health Sciences",
+    "Programme": "Bachelor of Optometry (B.Optom.)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Health Sciences",
+    "Programme": "Bachelor in Medical Radiology & Imaging Technology (BMRIT)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Health Sciences",
+    "Programme": "B.Sc. in Medical Microbiology (B.Sc. MM)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Health Sciences",
+    "Programme": "B.Sc. in Human Nutrition (B.Sc. HN)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Health Sciences",
+    "Programme": "Bachelor in Operation Theatre Technology (BOTT) (New)",
+    "Level": "UG",
+    "Type": "New"
+  },
+  {
+    "School / Department": "School of Health Sciences",
+    "Programme": "Master of Physiotherapy (MPT)",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Health Sciences",
+    "Programme": "M.Sc. in Medical Laboratory Technology (M.Sc. MLT)",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Health Sciences",
+    "Programme": "M.Sc. in Human Nutrition (M.Sc. HN)",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Health Sciences",
+    "Programme": "Master in Medical Radiology and Imaging Technology (MMRIT) (New)",
+    "Level": "PG",
+    "Type": "New"
+  },
+  {
+    "School / Department": "School of Health Sciences",
+    "Programme": "Master in Optometry (M.Optom.) (New)",
+    "Level": "PG",
+    "Type": "New"
+  },
+  {
+    "School / Department": "School of Pharmaceutical Sciences",
+    "Programme": "B. Pharm.",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Pharmaceutical Sciences",
+    "Programme": "B. Pharm. (Lateral Entry)",
+    "Level": "UG",
+    "Type": "Lateral Entry"
+  },
+  {
+    "School / Department": "School of Pharmaceutical Sciences",
+    "Programme": "D. Pharm.",
+    "Level": "Diploma",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Pharmaceutical Sciences",
+    "Programme": "M. Pharm. (Pharmaceutics)",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Pharmaceutical Sciences",
+    "Programme": "M. Pharm. (Pharmaceutical Chemistry)",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Pharmaceutical Sciences",
+    "Programme": "M. Pharm. (Pharmacology)",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Pharmaceutical Sciences",
+    "Programme": "M. Pharm. (Pharmacognosy)",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Languages",
+    "Programme": "B.A.(Hons.) English",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Languages",
+    "Programme": "B.A. Combination / B.A. Honours / B.A. Honours with Research",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Languages",
+    "Programme": "M.A. English",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Languages",
+    "Programme": "M.A. Hindi",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Languages",
+    "Programme": "M.A. Sanskrit",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Languages",
+    "Programme": "Certificate Course in German / French / Russian / Spanish / Mandarin",
+    "Level": "Certificate",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Languages  Jain Shodh Peeth",
+    "Programme": "MA (Jain Darshan) (New)",
+    "Level": "PG",
+    "Type": "New"
+  },
+  {
+    "School / Department": "School of Languages  Jain Shodh Peeth",
+    "Programme": "MA (Prakrit) (New)",
+    "Level": "PG",
+    "Type": "New"
+  },
+  {
+    "School / Department": "School of Languages  Jain Shodh Peeth",
+    "Programme": "Certificate in Jain Darshan / Prakrit / Jain Vidhi-Vidhan / Vaastu-Jyotish (New)",
+    "Level": "Certificate",
+    "Type": "New"
+  },
+  {
+    "School / Department": "Atal Bihari Vajpayee School of Legal Studies",
+    "Programme": "B.A.LL.B. (Hons.)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "Atal Bihari Vajpayee School of Legal Studies",
+    "Programme": "B.B.A LL.B. (Hons.)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "Atal Bihari Vajpayee School of Legal Studies",
+    "Programme": "L.L.B.(Hons.)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "Atal Bihari Vajpayee School of Legal Studies",
+    "Programme": "L.L.M. (2 Years)",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "Atal Bihari Vajpayee School of Legal Studies",
+    "Programme": "L.L.M. (1 Year) (New)",
+    "Level": "PG",
+    "Type": "New"
+  },
+  {
+    "School / Department": "School of Hospitality, Tourism & Catering Technology",
+    "Programme": "Bachelor of Hotel Management & Catering Technology (BHMCT)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Hospitality, Tourism & Catering Technology",
+    "Programme": "Master of Hotel Management and Catering Technology (MHMCT)",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Hospitality, Tourism & Catering Technology",
+    "Programme": "Diploma in Front Office / Food & Beverage Service / Food Production / Bakery & Confectionery",
+    "Level": "Diploma",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Creative & Performing Arts  Music",
+    "Programme": "M.A. Music (Vocal / Tabla)",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Creative & Performing Arts  Music",
+    "Programme": "Master of Performing Arts (Kathak)",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Creative & Performing Arts  Music",
+    "Programme": "Bachelor of Performing Arts (Tabla / Vocal / Kathak)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Creative & Performing Arts  Fine Arts",
+    "Programme": "Bachelor of Fine Arts (Painting / Applied Art / Sculpture)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Creative & Performing Arts  Fine Arts",
+    "Programme": "Master of Fine Arts (Painting / Applied Arts / Sculpture)",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Creative & Performing Arts  Fine Arts",
+    "Programme": "Certificate Courses (Painting / Applied Art / Sculpture / Photography / Graphic Design / 3D Animation / 3D Modeling)",
+    "Level": "Certificate",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Teacher Education  Education",
+    "Programme": "B.Ed.",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Teacher Education  Education",
+    "Programme": "M.Ed.",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Teacher Education  Education",
+    "Programme": "Integrated Teacher Education Programme  Science / Arts (New)",
+    "Level": "UG",
+    "Type": "New"
+  },
+  {
+    "School / Department": "School of Teacher Education  Education",
+    "Programme": "Certificate course on Digigogy / Educational Leadership and Management (New)",
+    "Level": "Certificate",
+    "Type": "New"
+  },
+  {
+    "School / Department": "School of Teacher Education  Physical Education",
+    "Programme": "B.P.Ed. / B.P.E.S.",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Teacher Education  Physical Education",
+    "Programme": "M.P.Ed.",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Teacher Education  Physical Education",
+    "Programme": "B.Sc. / M.Sc. / M.A. Yoga Science",
+    "Level": "UG/PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Teacher Education  Physical Education",
+    "Programme": "P.G. Diploma in Yoga Education",
+    "Level": "PG Diploma",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Arts, Humanities & Social Sciences",
+    "Programme": "B.A.(Hons.) Economics / Philosophy / Political Science / Psychology / Sociology",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Arts, Humanities & Social Sciences",
+    "Programme": "B.Sc. (Hons.) Clinical Psychology (New)",
+    "Level": "UG",
+    "Type": "New"
+  },
+  {
+    "School / Department": "School of Arts, Humanities & Social Sciences",
+    "Programme": "M.A. Economics / Hindu Studies / Public Health / Clinical Psychology / Sociology / Journalism",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Arts, Humanities & Social Sciences",
+    "Programme": "Master of Social Work (MSW)",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Arts, Humanities & Social Sciences",
+    "Programme": "B.Lib. & I.Sc. / M.Lib. & I.Sc.",
+    "Level": "UG/PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Arts, Humanities & Social Sciences",
+    "Programme": "B.A. / M.A. (Journalism and Mass Communication)",
+    "Level": "UG/PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Arts, Humanities & Social Sciences",
+    "Programme": "PG Diploma in Journalism / Guidance and Counselling",
+    "Level": "PG Diploma",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Arts, Humanities & Social Sciences  Deendayal Shodh Kendra",
+    "Programme": "M.A. Jyotirvigyan",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Arts, Humanities & Social Sciences  Deendayal Shodh Kendra",
+    "Programme": "Diploma in Karmkand / P.G. Diploma in Vastu Shastra (New)",
+    "Level": "Diploma",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Business Management",
+    "Programme": "MBA (AICTE Approved)",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Business Management",
+    "Programme": "M.Com",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Business Management",
+    "Programme": "Master of Hospital Administration (MHA)",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Business Management",
+    "Programme": "BBA (AICTE Approved)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Business Management",
+    "Programme": "B.Com. (Hons)",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Business Management",
+    "Programme": "Integrated MBA (5 Year) (New)",
+    "Level": "UG+PG",
+    "Type": "New"
+  },
+  {
+    "School / Department": "School of Advanced Agriculture Sciences & Technology",
+    "Programme": "B.Sc. (Hons.) Agriculture",
+    "Level": "UG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Advanced Agriculture Sciences & Technology",
+    "Programme": "M.Sc. Ag. Agronomy / Horticulture (Fruit/Vegetable/Floriculture)",
+    "Level": "PG",
+    "Type": "Regular"
+  },
+  {
+    "School / Department": "School of Advanced Agriculture Sciences & Technology",
+    "Programme": "M.Sc. (Food Science & Technology)",
+    "Level": "PG",
+    "Type": "Regular"
+  }
+]

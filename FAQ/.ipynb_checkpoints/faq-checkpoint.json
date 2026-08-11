@@ -1,0 +1,195 @@
+[
+  {
+    "question": "Chhatrapati Shahu Ji Maharaj University (CSJMU) ke baare me general information batao.",
+    "answer": "CSJMU Kanpur ek state university hai jo 1966 me establish hui thi. Ye NAAC A++ accredited hai, Tier-I University ke roop me UGC dwara recognize hai, aur QS Asia Ranking 2025 me bhi shamil hai. Iske 700 affiliated colleges hain aur campus me 13 schools aur 28 departments hain jo Arts, Science, Commerce, Agriculture, Management, Medicine, Engineering, aur aur bhi subjects cover karte hain.",
+    "document": "about_csjm.txt"
+  },
+  {
+    "question": "CSJMU ke School of Engineering and Technology (UIET) ke programs aur facilities kya hain?",
+    "answer": "UIET modern laboratories, experienced faculty aur dynamic academic environment ke saath undergraduate aur postgraduate engineering programs offer karta hai. Yahan creativity, critical thinking aur problem-solving pe focus hai. Research, industry collaboration aur skill development ke zariye students ko competent engineers aur innovators banaya jata hai.",
+    "document": "about_csjm.txt"
+  },
+  {
+    "question": "CSJMU ke admission coordinators kaun hain aur unke contact details kaise milenge?",
+    "answer": "Har programme ke liye admission coordinators assign kiye gaye hain, jaise B.Tech, BCA/MCA, M.Tech, Biotechnology, Health Sciences, Legal Studies, Business Management, Agriculture, aur Arts. Document me unke naam aur contact numbers diye gaye hain jisse students directly admission queries ke liye unse sampark kar sakte hain.",
+    "document": "admission_coordinators.json"
+  },
+  {
+    "question": "CSJMU ke different programmes ke admission ke liye responsible faculty members kaise identify karen?",
+    "answer": "Document me har department aur programme ke liye responsible faculty members listed hain. Jaise Engineering ke liye Dr. Abhishek Kumar Chandra, Biotechnology ke liye Dr. Alok Pandey, Legal Studies ke liye Mr. Ashok Kumar, aur MBA ke liye Dr. Prashant Trivedi. Ye details admission process aur queries ke liye official reference hain.",
+    "document": "admission_coordinators.json"
+  },
+  {
+    "question": "CSJMU me admission process kaise hota hai?",
+    "answer": "Admission process online registration se start hota hai jisme candidate ko WRN (Unique ID) milta hai. Merit list aur counselling ke baad selected candidates ko department visit karna hota hai. Fee payment online/offline dono mode me possible hai aur admission finalise notified time period ke andar hota hai.",
+    "document": "admission_process.txt"
+  },
+  {
+    "question": "CSJMU ke different programmes ke admission criteria kya hain?",
+    "answer": "B.Tech admission JEE Mains rank ke basis par hota hai, M.Tech me merit aur GATE preference hota hai, BCA aur B.Voc merit-based hote hain, MCA ke liye screening/programming test hota hai, aur B.Des ke liye 10+2/10+3 minimum 45% marks required hote hain. Diploma programmes ke liye 10th pass with Science & Maths compulsory hai.",
+    "document": "admission_process.txt"
+  },
+  {
+    "question": "CSJMU ke School of Engineering & Technology me kaun‑kaun se B.Tech programmes available hain?",
+    "answer": "University me B.Tech Computer Science & Engineering, Artificial Intelligence, Electronics & Communication, Chemical Engineering, Mechanical Engineering, Materials Science & Metallurgical Engineering ke regular programmes hain. Saath hi lateral entry options bhi available hain jaise Chemical, ECE aur Mechanical Engineering.",
+    "document": "all_courses.json"
+  },
+  {
+    "question": "CSJMU me B.Tech lateral entry options kya hain?",
+    "answer": "Lateral entry ke through candidates 2nd year me admission le sakte hain. School of Engineering & Technology me Chemical Engineering, Electronics & Communication Engineering, aur Mechanical Engineering ke lateral entry programmes listed hain.",
+    "document": "all_courses.json"
+  },
+  {
+    "question": "CSJMU ke notable alumni aur unke current positions ke baare me",
+    "answer": "CSJMU ke alumni aur associated experts prestigious institutions aur organizations me kaam kar rahe hain. Jaise Prof. Rajeev Kumar (Professor, IIT Mandi), Dr. Anand Handa (CSO, C3i Hub, IIT Kanpur), Dr. Raghvendra Singh (Associate Professor, IIT Kanpur), Prof. Surya Prakash (Professor, IIT Indore), aur ISRO ke scientists Atul Nigotia, Priyanka Mishra (Deputy Project Director, Chandrayaan‑3), aur Priyanka Yadav.",
+    "document": "allumini.json"
+  },
+  {
+    "question": "CSJMU alumni ka contribution research aur national projects me kya hai?",
+    "answer": "Alumni ne IITs me teaching aur research me significant contributions diye hain, aur ISRO me Chandrayaan‑3 jaise national space missions me leadership roles nibhaye hain. Ye alumni CSJMU ki academic excellence aur national impact ko reflect karte hain.",
+    "document": "allumini.json"
+  },
+  {
+    "question": "CSJMU me admission ke liye kaun‑kaun se boards aur universities approve hain?",
+    "answer": "CSJMU me admission ke liye Central Board of Secondary Education (CBSE), Council for the Indian School Certificate Examinations (CISCE), Cambridge International Examination (CIE), aur state boards jaise UP Board, Bihar Board, Assam Board, Kerala Board, Karnataka Board, Haryana Board, aur aur bhi recognized boards ke students eligible hote hain.",
+    "document": "approved_boards.txt"
+  },
+  {
+    "question": "CSJMU me admission ke liye kya state boards ke students eligible hote hain?",
+    "answer": "Haan, CSJMU me multiple state boards ke students eligible hote hain jaise Andhra Pradesh Board of Intermediate Education, Chhattisgarh Board of Secondary Education, Gujarat Board, Himachal Pradesh Board, Jharkhand Academic Council, Madhya Pradesh State Open School, aur aur bhi boards jo document me listed hain.",
+    "document": "approved_boards.txt"
+  },
+  {
+    "question": "CSJMU ke diploma programmes ke eligibility aur admission process kya hai?",
+    "answer": "Diploma in Mechanical Engineering aur Metallurgy & Material Technology (AICTE approved) 3 saal ke programmes hain jisme 10th pass with Science & Maths compulsory hai. Diploma in Fashion Technology 1 saal ka programme hai jisme 10+2 kisi bhi stream se eligible hai. In sabhi courses ke liye admission CSJMU Admission Portal par merit ke basis par hota hai.",
+    "document": "course_eligibility.json"
+  },
+  {
+    "question": "CSJMU ke B.Sc. Honours programmes ke eligibility aur fees kya hai?",
+    "answer": "B.Sc. (Hons.) Physics, Chemistry aur Mathematics 3 saal ke programmes hain. Eligibility 12th pass with Physics, Chemistry, Mathematics hai. Annual fees ₹34,400 hai aur admission direct merit ke basis par hota hai.",
+    "document": "course_eligibility.json"
+  },
+  {
+    "question": "CSJMU ke UIET me kaun‑kaun se departments aur unke courses available hain?",
+    "answer": "UIET me Computer Science & Engineering, Electronics & Communication, Chemical Engineering, Mechanical Engineering, Materials Science & Metallurgical Engineering, aur Computer Applications ke departments hain. Ye departments B.Tech, M.Tech, Diploma, Integrated M.Sc., aur PhD programmes offer karte hain.",
+    "document": "departments_of_uiet.txt"
+  },
+  {
+    "question": "CSJMU ke engineering departments ki facilities aur focus areas kya hain?",
+    "answer": "Har department apne specialized labs aur modern infrastructure ke saath students ko train karta hai. CSE me AI, ML, Data Science aur Cloud Computing electives hain; ECE me VLSI, Signal Processing aur Fibre Optics research hoti hai; Chemical Engineering me CHEMCAD, ANSYS aur MATLAB software use hote hain; Mechanical Engineering me design aur manufacturing labs hain; Metallurgical Engineering me nano-materials aur smart materials research hoti hai. Ye sab students ko industry aur higher studies ke liye prepare karte hain.",
+    "document": "departments_of_uiet.txt"
+  },
+  {
+    "question": "CSJMU ke Vice Chancellor ka vision aur message students ke liye kya hai?",
+    "answer": "Vice Chancellor Prof. Vinay Kumar Pathak ne apne message me kaha hai ki CSJMU ek NAAC A++ graded aur UGC Grade I institution hai jo national aur international rankings me shamil hai. University holistic learning, inclusivity, leadership roles aur extracurricular engagement ko promote karti hai, jisse students apne best version ban sakein.",
+    "document": "dignities_message.txt"
+  },
+  {
+    "question": "CSJMU ke Vice Chancellor ne campus facilities aur student support ke baare me kya highlight kiya hai?",
+    "answer": "Message me state‑of‑the‑art laboratories, sports facilities, music aur fine arts departments, rich library resources, placement cell aur incubation foundation ka zikr hai. Ye sab students ko academics ke saath career aur entrepreneurship me bhi support karte hain. Inclusivity aur equitable opportunities ko bhi fundamental principle ke roop me highlight kiya gaya hai.",
+    "document": "dignities_message.txt"
+  },
+  {
+    "question": "CSJMU campus me students ke liye kaun‑kaun si facilities available hain?",
+    "answer": "Campus me ICT enabled classrooms, state‑of‑the‑art laboratories, central library, boys aur girls hostels, sports facilities, auditorium, swimming pool, health centre aur multi‑purpose hall available hain. Ye sab students ko academics ke saath holistic development ke liye support karte hain.",
+    "document": "facilities_at_csjm.txt"
+  },
+  {
+    "question": "CSJMU me students ke liye hobby clubs kaun‑kaun se hain?",
+    "answer": "Students ke liye multiple hobby clubs available hain jaise Cultural Club, Fitness Club, Gardening Club, Photography Club, Literary Club, Robots & Drone Club, Cooking Club aur Coding Club. Ye clubs extracurricular engagement aur talent development ke liye platform provide karte hain.",
+    "document": "facilities_at_csjm.txt"
+  },
+  {
+    "question": "CSJMU me admission process aur registration kaise hota hai?",
+    "answer": "Sabhi admissions University website ke Admission Portal par hote hain. Candidate ko WRN (Direct Registration) karna hota hai aur maximum 3 programmes aur 10 departments/colleges choose kar sakta hai. Admission merit ya entrance exam ke basis par hota hai, aur document verification aur fee payment ke baad confirm kiya jata hai.",
+    "document": "guidelines_for_admission.txt"
+  },
+  {
+    "question": "CSJMU me admission ke liye eligibility aur reservation rules kya hain?",
+    "answer": "Undergraduate admission ke liye candidate ko 12th pass hona chahiye kisi approved board se, aur postgraduate admission ke liye graduation complete hona chahiye. Reservation Uttar Pradesh Government/University rules ke hisaab se SC/ST/OBC/EWS candidates ko milega, lekin doosre states ke candidates general category me treat kiye jayenge. Sports quota ke liye trials hote hain aur undertaking deni hoti hai ki student inter‑university/national tournaments me participate karega.",
+    "document": "guidelines_for_admission.txt"
+  },
+  {
+    "question": "CSJMU campus me hostel facilities kya hain?",
+    "answer": "University me total 6 hostels hain (2 boys aur 4 girls hostels) jinki capacity 1114 students hai. Hostels me mess facilities (4 meals daily), 24×7 electricity, security, RO drinking water, first‑aid aur ambulance services, newspapers, housekeeping, aur proposed facilities jaise Wi‑Fi, hot water, laundry aur library available hain. Recreational options me indoor/outdoor sports, gym, cultural activities aur student councils shamil hain.",
+    "document": "hostel.txt"
+  },
+  {
+    "question": "CSJMU ke boys hostels ki capacity aur fees kya hai?",
+    "answer": "Shivaji Boys Hostel me 198 rooms aur 400 students ki capacity hai, jiska annual rent ₹22,680 hai. Swarn Jayanti Boys Hostel me 100 rooms aur 200 students ki capacity hai, jiska annual rent ₹30,870 hai. Mess fees tender ke baad decide hoti hai.",
+    "document": "hostel.txt"
+  },
+  {
+    "question": "CSJM Innovation Foundation (CSJMIF) kya hai aur iska vision kya hai?",
+    "answer": "CSJMIF ek Section‑8 (Not for Profit) techno‑business incubator hai jo CSJM University Kanpur dwara promote kiya gaya hai. Iska vision entrepreneurship ko foster karna, sustainability technology aur management practices ko support karna, aur startups ko hand‑holding, mentoring, product development, pilot runs, market access aur acceleration ke zariye grow karne me madad karna hai.",
+    "document": "innovation_foundation.txt"
+  },
+  {
+    "question": "CSJMIF ke programs, services aur key metrics kya hain?",
+    "answer": "CSJMIF ne 200+ events organize kiye hain, 39 startups ko support kiya hai, aur 50 crore se zyada turnover generate hua hai. Services me flexible office space, high‑speed internet, meeting rooms, IP facilitation, Faculty Development Programs (FDP), Management/Entrepreneurship Development Programs (MDP/EDP), aur flagship incubation program Navachar Prakoshta shamil hain.",
+    "document": "innovation_foundation.txt"
+  },
+  {
+    "question": "CSJMU ke campus placements aur job fairs ke results kya hain?",
+    "answer": "2023‑24 me 84+ campus drives huye aur 419+ selections hui. 2024‑25 ongoing session me ab tak 81+ drives aur 440+ selections ho chuki hain, jisme highest package ₹12.5 LPA aur median package ₹3.2 LPA hai. Affiliated colleges me 16+ job fairs huye jisme 2766+ selections hui hain.",
+    "document": "placements.txt"
+  },
+  {
+    "question": "CSJMU students ke liye placement cell aur career support services kya provide karta hai?",
+    "answer": "Placement cell students ke liye technical training sessions, career counselling, personality development programs, communication improvement sessions aur pre‑placement talks organize karta hai. Ye services students ko job market ke liye prepare karte hain aur unki employability enhance karte hain.",
+    "document": "placements.txt"
+  },
+  {
+    "question": "CSJMU ke CSE B.Tech programme ka syllabus kya hai?",
+    "answer": "CSE syllabus 8 semesters me divided hai. Pehle semesters me Mathematics, Physics, Chemistry, Programming in C, Engineering Drawing aur Universal Human Values jaise core subjects hote hain. Aage chal kar Data Structures, Operating Systems, DBMS, Computer Networks, Compiler Design, Software Engineering, Algorithms, Theory of Computation aur electives (AI, Cloud, Graphics, etc.) cover kiye jaate hain. Final year me projects aur open electives shamil hote hain.",
+    "document": "syllabus_and_lab_of_uiet.txt"
+  },
+  {
+    "question": "CSJMU ke CSE department me kaun‑kaun se laboratories available hain?",
+    "answer": "Department me CSE Core Lab, Advanced Lab, Microprocessor & Digital Electronics Lab, Network Lab, Research & BTP Lab, DBMS Lab, Super Computer Lab aur Artificial Intelligence Lab available hain. Ye labs students ko practical exposure aur research opportunities provide karte hain.",
+    "document": "syllabus_and_lab_of_uiet.txt"
+  },
+  {
+    "question": "CSJMU UIET ke B.Tech programmes ke eligibility aur admission process kya hai?",
+    "answer": "B.Tech Computer Science & Engineering, Artificial Intelligence aur Electronics & Communication Engineering programmes AICTE approved hain. Inme admission ke liye candidate ko 10+2 pass hona chahiye Physics, Chemistry, Mathematics ke saath aur PCM me minimum 45% marks hone chahiye. Admission CSJM University B.Tech Admission Portal par JEE Mains rank ke basis par hota hai.",
+    "document": "uiet_all_courses_info.json"
+  },
+  {
+    "question": "CSJMU UIET ke B.Tech programmes ki duration, seats aur fees kya hai?",
+    "answer": "B.Tech CSE (4 years, 180+EWS seats, ₹1,15,200 annual fees), B.Tech CSE (AI) (4 years, 60+EWS seats, ₹1,15,200 annual fees), aur B.Tech ECE (4 years, 90+EWS seats, ₹90,200 annual fees) available hain. Sabhi programmes AICTE approved hain.",
+    "document": "uiet_all_courses_info.json"
+  },
+  {
+    "question": "CSJMU UIET ke Dean Academics aur Director kaun hain aur unse kaise contact karein?",
+    "answer": "Dean Academics Dr. Brishti Mitra hain (email: dean_acad@csjmu.ac.in, mobile: 9935167873). Director of UIET Dr. Alok Kumar hain (email: director.uiet@csjmu.ac.in, mobile: 7007713064). Dono ke detailed profiles University website par available hain.",
+    "document": "uiet_hod.json"
+  },
+  {
+    "question": "CSJMU UIET ke departments ke HoDs ke contact details kya hain?",
+    "answer": "Computer Science & Engineering ke HoD Dr. Sandesh Gupta (email: sandesh@csjmu.ac.in, mobile: 9830530450), Electronics & Communication Engineering ke HoD Dr. Ajeet Kumar Srivastava (email: ajeetsrivastava@csjmu.ac.in, mobile: 9307511919), aur Computer Applications ke HoD Dr. Pushpa Mamoria (email: pushpamamoria@csjmu.ac.in) listed hain.",
+    "document": "uiet_hod.json"
+  },
+  {
+    "question": "CSJMU UIET ke Computer Science & Engineering department ke HoD kaun hain?",
+    "answer": "Dr. Sandesh Gupta CSE department ke HoD aur Associate Professor hain. Unka expertise medical image processing, computer vision, artificial intelligence, biometrics aur data‑driven systems me hai. Wo ICPC Asia Kanpur Site ke Regional Contest Director bhi hain aur 20+ saal ka teaching aur research experience rakhte hain.",
+    "document": "uiet_teachers_information.txt"
+  },
+  {
+    "question": "CSJMU UIET ke CSE aur CSE‑AI departments ke key faculty members kaun hain aur unke research areas kya hain?",
+    "answer": "Dr. Deepak Kumar Verma Associate Professor hain jinka research focus Mobile Ad‑Hoc Networks security, DBMS aur Software Engineering par hai. Dr. Alok Kumar Associate Professor aur Director of UIET hain, jinka research Natural Language Processing, Sentiment Analysis aur Machine Learning par centered hai. Ye sabhi faculty advanced AI aur computational research me actively involved hain.",
+    "document": "uiet_teachers_information.txt"
+  },
+  {
+    "question": "CSJMU ko apni higher education ke liye kyun choose karna chahiye?",
+    "answer": "CSJMU ek NAAC A++ accredited aur UGC Category‑1 University hai jo QS World University Rankings me recognized hai. University diverse cultural environment, globally recognized degrees, state‑of‑the‑art infrastructure, industry‑driven curriculum, internships aur placement support provide karti hai. Ye sab milkar ek transformative academic journey ensure karte hain.",
+    "document": "why_csjm.txt"
+  },
+  {
+    "question": "CSJMU international students ke liye kya opportunities provide karta hai?",
+    "answer": "University global exposure aur exchange programs, scholarships, aur vibrant campus life offer karti hai. International students ko diverse community ke saath study karne ka mauka milta hai, jisse unhe Indian culture aur world‑class education dono ka experience milta hai.",
+    "document": "why_csjm.txt"
+  },
+  {
+    
+  }
+]
